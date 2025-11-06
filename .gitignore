@@ -2,7 +2,7 @@
 __pycache__/
 *.pyc
 
-# Virtual environment
+# Virtual Environment
 myvenv/
 venv/
 env/
@@ -13,6 +13,3 @@ env/
 
 # VS Code
 .vscode/
-
-# OS files
-Thumbs.db
